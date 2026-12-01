@@ -1,2 +1,3 @@
-- externalId: ds_icapi
-  name: Ice Cream Factory Source Data
+name: Ice Cream Factory Source Data
+externalId: ${icapi_ds_external_id}
+description: creating icecream api datasetsAcl

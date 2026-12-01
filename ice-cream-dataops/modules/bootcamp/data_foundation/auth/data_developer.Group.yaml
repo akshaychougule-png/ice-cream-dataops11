@@ -1,5 +1,6 @@
 name: data_developer
 sourceId: {{ data_developer_source_id }}
+
 capabilities:
   - dataModelInstancesAcl:
       actions: [READ, WRITE]
